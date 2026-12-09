@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:p="http://www.springframework.org/schema/p"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    
+    
+    <!-- ----------------------------------First Type---------------------------------------------------  -->
+        
+    <bean name="st1" class="com.First_Project.Primitives.Student">
+    	<property name="id">
+    		<value>101</value>
+    	</property>
+    	
+    	<property name="name">
+    	<value>Om</value>
+    	</property>
+    	
+    	<property name="address">
+    	<value>Hyderabad</value>
+    	</property>
+    </bean>
+    
+    
+     <!-- ------------------------------------Second Type---------------------------------------------------  -->
+    
+    <bean name="st2" class="com.First_Project.Primitives.Student">
+    	<property name="id" value="102"></property>
+    	
+    	<property name="name" value="Shyam"></property>
+    	
+    	<property name="address" value="Amravati"></property>
+    </bean>
+    
+    
+    
+     <!-- ------------------------------------Third Type---------------------------------------------------  -->
+    
+    <bean name="st3" class="com.First_Project.Primitives.Student" p:id="103" p:name="Ram" p:address="Akot"></bean>
+    
+    
+
+</beans>
